@@ -1,0 +1,176 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Fara bara de sus a sistemului: fiecare ecran isi pune bara lui (layout/toolbar.xml), ca sa stea corect sub bara de stare (edge-to-edge, Android 15+). -->
+    <!-- Tema Portelan (spec design §8): luminoasa, alb-negru-gri, cu Geist. Ecranele cer culorile dupa rol
+         (?attr/colorPrimary, ?attr/colorSurfaceContainer), deci o culoare schimbata aici se schimba peste tot. -->
+    <style name="Base.Theme.AIStudyHub" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Accentul e negrul: butonul principal, campul activ, selectia de text. -->
+        <item name="colorPrimary">@color/ph_text</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ph_subtle</item>
+        <item name="colorOnPrimaryContainer">@color/ph_text</item>
+        <item name="colorSecondary">@color/ph_muted</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/ph_subtle</item>
+        <item name="colorOnSecondaryContainer">@color/ph_text</item>
+        <item name="colorTertiary">@color/ph_muted</item>
+        <item name="colorOnTertiary">@color/white</item>
+
+        <!-- Fundalul si suprafetele. -->
+        <item name="android:colorBackground">@color/ph_bg</item>
+        <item name="colorOnBackground">@color/ph_text</item>
+        <item name="colorSurface">@color/ph_bg</item>
+        <item name="colorOnSurface">@color/ph_text</item>
+        <item name="colorSurfaceVariant">@color/ph_subtle</item>
+        <item name="colorOnSurfaceVariant">@color/ph_muted</item>
+        <item name="colorSurfaceContainerLowest">@color/ph_surface</item>
+        <item name="colorSurfaceContainerLow">@color/ph_surface</item>
+        <item name="colorSurfaceContainer">@color/ph_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/ph_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/ph_subtle</item>
+        <item name="colorOutline">@color/ph_border</item>
+        <item name="colorOutlineVariant">@color/ph_border</item>
+
+        <item name="colorError">@color/ph_error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Geist peste tot: textul simplu si fiecare rol de tipografie Material folosit in ecrane. -->
+        <item name="android:textViewStyle">@style/Widget.Ph.TextView</item>
+        <!-- Layout-urile standard ale platformei (simple_list_item_2, simple_spinner_item) isi iau stilul din tema. -->
+        <item name="android:textAppearanceListItem">@style/TextAppearance.Ph.ListItem</item>
+        <item name="android:textAppearanceListItemSecondary">@style/TextAppearance.Ph.ListItemSecondary</item>
+        <item name="textAppearanceListItem">@style/TextAppearance.Ph.ListItem</item>
+        <item name="textAppearanceListItemSecondary">@style/TextAppearance.Ph.ListItemSecondary</item>
+        <item name="textAppearanceLargePopupMenu">@style/TextAppearance.Ph.ListItem</item>
+        <item name="textAppearanceSmallPopupMenu">@style/TextAppearance.Ph.ListItem</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/TextAppearance.Ph.ListItem</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/TextAppearance.Ph.ListItem</item>
+        <item name="android:spinnerItemStyle">@style/Widget.Ph.SpinnerItem</item>
+        <item name="android:spinnerDropDownItemStyle">@style/Widget.Ph.SpinnerDropDownItem</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Ph.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Ph.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Ph.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Ph.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Ph.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Ph.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Ph.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Ph.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Ph.LabelMedium</item>
+
+        <!-- Formele Portelan: butoane negre, campuri conturate, carduri cu margine fina. -->
+        <item name="materialButtonStyle">@style/Widget.Ph.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Ph.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.Ph.TextInput</item>
+        <item name="materialCardViewStyle">@style/Widget.Ph.Card</item>
+
+        <!-- Bara de stare si bara de navigare, cu iconite inchise pe fundalul deschis. -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.AIStudyHub" parent="Base.Theme.AIStudyHub" />
+
+    <!-- Textul simplu: Geist regular prin textAppearance, nu printr-un fontFamily de tema. Un fontFamily de tema
+         ar inlocui fontFamily-ul fiecarui TextView si al fiecarui TextAppearance.Ph.*, deci greutatile 500/600 n-ar mai ajunge. -->
+    <style name="TextAppearance.Ph.ListItem" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/geist_regular</item>
+        <item name="fontFamily">@font/geist_regular</item>
+    </style>
+    <style name="TextAppearance.Ph.ListItemSecondary" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/geist_regular</item>
+        <item name="fontFamily">@font/geist_regular</item>
+    </style>
+    <style name="Widget.Ph.SpinnerItem" parent="Widget.AppCompat.TextView.SpinnerItem">
+        <item name="android:textAppearance">@style/TextAppearance.Ph.BodyLarge</item>
+    </style>
+    <style name="Widget.Ph.SpinnerDropDownItem" parent="Widget.AppCompat.DropDownItem.Spinner">
+        <item name="android:textAppearance">@style/TextAppearance.Ph.BodyLarge</item>
+    </style>
+
+    <style name="Widget.Ph.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Ph.BodyMedium</item>
+    </style>
+
+    <!-- Tipografia: titlurile pe Geist semibold, etichetele pe medium, textul de citit pe regular, cel putin 16sp. -->
+    <style name="TextAppearance.Ph.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/geist_semibold</item>
+        <item name="android:fontFamily">@font/geist_semibold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="TextAppearance.Ph.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/geist_semibold</item>
+        <item name="android:fontFamily">@font/geist_semibold</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+    <style name="TextAppearance.Ph.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/geist_semibold</item>
+        <item name="android:fontFamily">@font/geist_semibold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.Ph.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/geist_medium</item>
+        <item name="android:fontFamily">@font/geist_medium</item>
+    </style>
+    <style name="TextAppearance.Ph.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/geist_regular</item>
+        <item name="android:fontFamily">@font/geist_regular</item>
+    </style>
+    <style name="TextAppearance.Ph.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/geist_regular</item>
+        <item name="android:fontFamily">@font/geist_regular</item>
+    </style>
+    <style name="TextAppearance.Ph.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/geist_regular</item>
+        <item name="android:fontFamily">@font/geist_regular</item>
+    </style>
+    <style name="TextAppearance.Ph.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/geist_medium</item>
+        <item name="android:fontFamily">@font/geist_medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Ph.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/geist_medium</item>
+        <item name="android:fontFamily">@font/geist_medium</item>
+    </style>
+
+    <!-- Butonul principal: negru, text alb, colturi de 8dp, 48dp inaltime. -->
+    <style name="Widget.Ph.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/ph_button_bg</item>
+        <item name="android:textColor">@color/ph_button_text</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ph.LabelLarge</item>
+    </style>
+
+    <!-- Butonul secundar: contur gri, text negru. -->
+    <style name="Widget.Ph.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/ph_border</item>
+        <item name="android:textColor">@color/ph_text</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Ph.LabelLarge</item>
+    </style>
+
+    <!-- Campurile: conturate, colturi de 8dp, conturul negru cand campul e activ. -->
+    <style name="Widget.Ph.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxStrokeColor">@color/ph_text</item>
+        <item name="boxBackgroundColor">@color/ph_surface</item>
+        <item name="hintTextColor">@color/ph_text</item>
+    </style>
+
+    <!-- Cardul: alb, margine de 1dp, colturi de 12dp, fara umbra. -->
+    <style name="Widget.Ph.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="strokeColor">@color/ph_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardBackgroundColor">@color/ph_surface</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+</resources>

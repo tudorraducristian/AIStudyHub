@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textul butonului principal: alb, iar inactiv ph_muted pe fundalul gri. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/ph_muted" android:state_enabled="false" />
+    <item android:color="@color/white" />
+</selector>

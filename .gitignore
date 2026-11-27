@@ -1,0 +1,22 @@
+# Secrete si date locale
+server/application-local.properties
+server/uploads/
+docs/pdf-curs/
+docs/masurare-ai/
+.superpowers/
+
+# Build
+server/target/
+web/node_modules/
+web/dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# IDE si sistem
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bara de sus, aceeasi pe toate ecranele. Activity-ul o face "action bar" cu setSupportActionBar.
+     Portelan (spec design §8): bara alba, cu linie gri jos, titlul negru pe Geist semibold. -->
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@drawable/bg_toolbar"
+    app:titleTextAppearance="@style/TextAppearance.Ph.TitleMedium"
+    app:titleTextColor="@color/ph_text" />

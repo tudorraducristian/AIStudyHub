@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cartea deschisa cu scanteia (D76), alba, pentru logo-ul negru de pe login: aceleasi forme ca iconita aplicatiei,
+     mutate cu translate ca desenul sa stea in mijlocul viewport-ului de 72. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <group
+        android:translateX="-18"
+        android:translateY="-14">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M32,47C39,44 46,44 52,48L52,77C46,73 39,73 32,76Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M56,48C62,44 69,44 76,47L76,76C69,73 62,73 56,77Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54,24Q55.5,30.5 62,32Q55.5,33.5 54,40Q52.5,33.5 46,32Q52.5,30.5 54,24Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M65,24Q65.6,26.4 68,27Q65.6,27.6 65,30Q64.4,27.6 62,27Q64.4,26.4 65,24Z" />
+    </group>
+</vector>

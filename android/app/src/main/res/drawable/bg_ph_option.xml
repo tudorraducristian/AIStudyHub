@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Randul unei variante de raspuns: margine de 1dp ph_border; bifat, margine neagra de 1,5dp. Colturi de 10dp. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ph_surface" />
+            <stroke android:width="1.5dp" android:color="@color/ph_text" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ph_surface" />
+            <stroke android:width="1dp" android:color="@color/ph_border" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</selector>

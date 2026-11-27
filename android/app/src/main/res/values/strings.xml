@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">AI Study Hub</string>
+
+    <!-- Erori comune -->
+    <string name="server_unreachable">Serverul nu răspunde.</string>
+    <string name="error_generic">Eroare de la server (%1$d).</string>
+    <string name="invalid_server">Adresa serverului nu e validă</string>
+
+    <!-- Login -->
+    <string name="login_server">Adresa serverului</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Parolă</string>
+    <string name="login_title">Intră în AI Study Hub</string>
+    <string name="login_subtitle">Folosește contul tău din aplicația web.</string>
+    <string name="login_button">Intră</string>
+    <string name="local_network_denied">Fără permisiunea „Dispozitive din apropiere”, aplicația nu ajunge la laptop. O poți da din setările aplicației.</string>
+
+    <!-- Cursuri -->
+    <string name="courses_welcome">Bine ai venit, %1$s</string>
+    <string name="courses_empty">Niciun curs încă. Creează unul din web.</string>
+    <string name="menu_notifications">Notificări</string>
+    <string name="menu_logout">Ieșire</string>
+    <string name="menu_notifications_count">Notificări (%1$d)</string>
+
+    <!-- Notificari -->
+    <string name="channel_name">Notificări AI Study Hub</string>
+    <string name="notifications_title">Notificări</string>
+    <string name="notifications_empty">Nicio notificare necitită.</string>
+    <string name="service_channel_name">Conexiune live</string>
+    <string name="service_text">Conectat. Notificările vin și cu aplicația în fundal.</string>
+    <string name="notifications_denied">Notificările sînt oprite din setări. Le vezi în «Notificări».</string>
+
+    <!-- Documente -->
+    <string name="documents_filter">Stare</string>
+    <string name="documents_empty">Niciun document aici.</string>
+    <string name="document_not_ready">Documentul nu e gata.</string>
+    <string name="status_ready">Gata</string>
+    <string name="status_processing">Se procesează</string>
+    <string name="status_failed">Eșuat</string>
+    <string name="status_all">Toate</string>
+    <string name="document_pages">%1$s · %2$s</string>
+    <!-- Romana are trei forme: 1 pagina, 2-19 pagini, 20+ "de pagini". -->
+    <plurals name="pages">
+        <item quantity="one">%d pagină</item>
+        <item quantity="few">%d pagini</item>
+        <item quantity="other">%d de pagini</item>
+    </plurals>
+
+    <!-- Documentul: rezumatul si quiz-urile -->
+    <string name="summary_title">Rezumat făcut de AI</string>
+    <string name="summary_model">gemma3:4b · rulează local</string>
+    <string name="summary_none">Niciun rezumat încă. Generează unul din web.</string>
+    <string name="quizzes_title">Quiz-uri</string>
+    <string name="quizzes_none">Niciun quiz gata. Generează unul din web.</string>
+    <string name="quiz_questions">%1$d întrebări</string>
+
+    <!-- Quiz -->
+    <string name="quiz_progress">Întrebarea %1$d din %2$d</string>
+    <string name="quiz_option">%1$s. %2$s</string>
+    <string name="quiz_back">Înapoi</string>
+    <string name="quiz_next">Următoarea</string>
+    <string name="quiz_submit">Trimite</string>
+    <string name="quiz_score">Scor: %1$d din %2$d</string>
+    <string name="quiz_answer">Ai ales %1$s · Corect: %2$s</string>
+    <string name="quiz_skipped">nimic</string>
+    <string name="quiz_done">Gata</string>
+</resources>

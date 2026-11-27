@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Patratul de 40dp din spatele iconitei unui rand: fundal ph_subtle, colturi de 10dp. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/ph_subtle" />
+    <corners android:radius="10dp" />
+</shape>

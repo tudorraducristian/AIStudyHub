@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fundalul butonului principal: negru, iar inactiv gri deschis (altfel un buton oprit arata la fel ca unul activ). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/ph_border" android:state_enabled="false" />
+    <item android:color="@color/ph_text" />
+</selector>

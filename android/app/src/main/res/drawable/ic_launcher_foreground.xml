@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desenul iconitei (D76): o carte deschisa, neagra, cu o scanteie deasupra, semnul AI-ului.
+     Totul sta in cercul din mijloc, de diametru 66 din 108, pe care launcher-ul nu-l taie niciodata.
+     Tot desenul serveste si ca iconita monocroma, pe care Android o coloreaza singur in tema telefonului. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pagina din stanga. -->
+    <path
+        android:fillColor="#FF09090B"
+        android:pathData="M32,47C39,44 46,44 52,48L52,77C46,73 39,73 32,76Z" />
+    <!-- Pagina din dreapta. -->
+    <path
+        android:fillColor="#FF09090B"
+        android:pathData="M56,48C62,44 69,44 76,47L76,76C69,73 62,73 56,77Z" />
+    <!-- Scanteia mare. -->
+    <path
+        android:fillColor="#FF09090B"
+        android:pathData="M54,24Q55.5,30.5 62,32Q55.5,33.5 54,40Q52.5,33.5 46,32Q52.5,30.5 54,24Z" />
+    <!-- Scanteia mica. -->
+    <path
+        android:fillColor="#FF09090B"
+        android:pathData="M65,24Q65.6,26.4 68,27Q65.6,27.6 65,30Q64.4,27.6 62,27Q64.4,26.4 65,24Z" />
+</vector>

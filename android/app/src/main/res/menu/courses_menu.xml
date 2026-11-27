@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Meniul din bara de sus a ecranului de cursuri. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_notifications"
+        android:icon="@drawable/ic_ph_bell"
+        android:title="@string/menu_notifications"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@drawable/ic_ph_log_out"
+        android:title="@string/menu_logout"
+        app:showAsAction="ifRoom" />
+</menu>

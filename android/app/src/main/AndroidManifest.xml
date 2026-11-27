@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Reteaua spre server, vibratia si notificarile de sistem (Android 13+). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Android 17: adresele din reteaua locala (hotspot, Wi-Fi de acasa) cer o permisiune separata. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Serviciul in prim-plan care tine linia live deschisa si in fundal (Android 14+ ingheata aplicatiile din fundal). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING" />
+
+    <!-- usesCleartextTraffic: serverul de pe laptop e pe http simplu, fara certificat. -->
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIStudyHub"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.CoursesActivity" />
+        <activity android:name=".ui.NotificationsActivity" />
+        <activity android:name=".ui.DocumentsActivity" />
+        <activity android:name=".ui.DocumentActivity" />
+        <!-- D58: la rotire ecranul nu se recreeaza, ca raspunsurile din quiz sa ramana. -->
+        <activity
+            android:name=".ui.QuizActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" />
+
+        <!-- stopWithTask: aplicatia inchisa din recente se opreste de tot, ca in spec §8.2. -->
+        <service
+            android:name=".live.LiveService"
+            android:exported="false"
+            android:foregroundServiceType="remoteMessaging"
+            android:stopWithTask="true" />
+    </application>
+
+</manifest>

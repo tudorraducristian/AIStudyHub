@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Culorile Portelan, aceleasi ca pe web (web/src/main.js si web/src/styles/portelan.css; spec design §6.1).
+         Folosite de tema din themes.xml; ecranele cer culorile dupa rol, nu dupa nume. -->
+    <color name="ph_bg">#FFF7F7F8</color>        <!-- fundalul paginii -->
+    <color name="ph_surface">#FFFFFFFF</color>   <!-- carduri, bara de sus, campuri -->
+    <color name="ph_subtle">#FFF4F4F5</color>    <!-- suprafata joasa: patratul iconitelor, varianta aleasa -->
+    <color name="ph_border">#FFE8E8EB</color>    <!-- margini de 1dp si separatoare -->
+    <color name="ph_text">#FF09090B</color>      <!-- titluri, text, butonul principal -->
+    <color name="ph_muted">#FF5F5F67</color>     <!-- text secundar: 6,3:1 pe alb -->
+    <color name="ph_faint">#FF71717A</color>     <!-- etichete mici si numere: 4,8:1 pe alb -->
+    <color name="ph_error">#FFDC2626</color>     <!-- doar erori, mereu cu text -->
+
+    <!-- Corectura din quiz, mereu cu ✓ sau ✗ si text (spec design §6.1). Verdele e mai inchis decat #16A34A,
+         ca textul sa treaca de 4,5:1 pe alb. -->
+    <color name="answer_correct">#FF15803D</color>
+    <color name="answer_wrong">#FFDC2626</color>
+</resources>
